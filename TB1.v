@@ -73,9 +73,9 @@ module proc_top_tb;
         din = 0;
         wait(!done);
 
-        //  SUB R0, R1 
+        //  ADD R0, R1 
         @(negedge clk);
-        din = {7'd0, INST(3'b011, 3'b000, 3'b001)};
+        din = {7'd0, INST(3'b010, 3'b000, 3'b001)};
         run = 1;
 
         @(negedge clk);
