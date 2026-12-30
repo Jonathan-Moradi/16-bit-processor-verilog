@@ -78,7 +78,7 @@ The processor operates on 16-bit data loaded through a DIN input. Instructions a
 
 ## Testbench
 
-The testbench validates all instruction types:
+The testbench runs a short program and checks the result:
 1. `MVI R0, 4` — load immediate value 4 into R0
 2. `MVI R1, 3` — load immediate value 3 into R1
 3. `ADD R0, R1` — R0 ← R0 + R1
